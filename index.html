@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1E88E5">
+
+    <!-- SEO -->
+    <title>Северный Путь — Грузоперевозки по России и СНГ | Доставим вовремя</title>
+    <meta name="description"
+        content="Северный Путь — грузоперевозки по России и СНГ. Собственный автопарк 420 машин, отслеживание 24/7, страхование груза. Сборные, негабаритные, температурные и контейнерные перевозки. Расчёт стоимости за 15 минут.">
+    <meta name="keywords"
+        content="северный путь, грузоперевозки, перевозка грузов, логистика, доставка грузов, сборные грузы, негабаритные грузы, рефрижератор, контейнерные перевозки, транспортная компания, грузоперевозки по России, СНГ, автопарк, страхование груза, северная логистика">
+    <meta name="author" content="Северный Путь">
+    <link rel="canonical" href="https://severny-put.example/">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Северный Путь — Грузоперевозки по России и СНГ">
+    <meta property="og:description"
+        content="Надёжные перевозки для бизнеса любого масштаба. Персональный менеджер и полный контроль на каждом этапе.">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:image" content="https://severny-put.example/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Северный Путь — Грузоперевозки">
+    <meta name="twitter:description" content="Доставим вовремя. Всегда.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Северный Путь",
+      "description": "Грузоперевозки по России и СНГ",
+      "url": "https://severny-put.example/",
+      "telephone": "+7-812-555-14-88",
+      "email": "info@severny-put.ru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Портовая, 18, оф. 305",
+        "addressLocality": "Санкт-Петербург",
+        "postalCode": "198035",
+        "addressCountry": "RU"
+      },
+      "areaServed": ["RU", "CIS"],
+      "priceRange": "$$"
+    }
+    </script>
+
+    <!-- JSON-LD FAQ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Сколько стоит перевозка груза?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стоимость зависит от расстояния, веса, типа груза и срочности. Воспользуйтесь калькулятором на сайте или оставьте заявку — менеджер рассчитает точную цену за 15 минут."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как застрахован груз?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Каждый груз застрахован на полную стоимость. Мы работаем с ведущими страховыми компаниями и компенсируем ущерб в случае форс-мажора."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие сроки доставки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сроки зависят от направления. В среднем 300–800 км в сутки. Точный срок фиксируется в договоре."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работаете ли вы с физическими лицами?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, мы работаем и с юридическими, и с физическими лицами. Для частных клиентов действуют гибкие условия."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="logo" aria-label="Северный Путь — на главную">
+                <span class="logo__mark" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="14" stroke="#1E88E5" stroke-width="2" />
+                        <path d="M16 6 L20 16 L16 13 L12 16 Z" fill="#1E88E5" />
+                        <path d="M16 26 L12 16 L16 19 L20 16 Z" fill="#1E88E5" opacity="0.45" />
+                    </svg>
+                </span>
+                <span class="logo__text">
+                    <strong>Северный Путь</strong>
+                    <small>Грузоперевозки по России и СНГ</small>
+                </span>
+            </a>
+
+            <nav class="nav" aria-label="Основная навигация">
+                <button class="nav__toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="nav__list" id="nav-menu">
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#how">Как работаем</a></li>
+                    <li><a href="#about">О компании</a></li>
+                    <li><a href="#calculator">Калькулятор</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <a href="#request-form" class="btn btn--outline header__cta">
+                Оставить заявку
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== HERO ========== -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__bg" role="img" aria-label="Фура на горной трассе в лучах солнца"></div>
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="suptitle">ГРУЗОПЕРЕВОЗКИ ПО РОССИИ</p>
+                    <h1 id="hero-title" class="hero__title">
+                        ДОСТАВИМ<br>
+                        <span class="hero__title-accent">ВОВРЕМЯ.</span><br>
+                        ВСЕГДА.
+                    </h1>
+                    <p class="hero__desc">
+                        Надёжные перевозки для бизнеса любого масштаба.
+                        Персональный менеджер и полный контроль на каждом этапе.
+                    </p>
+                    <div class="hero__badges">
+                        <span class="badge badge--clock">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                                <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                            Расчёт за 15 минут
+                        </span>
+                        <span class="badge badge--shield">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor"
+                                    stroke-width="2" stroke-linejoin="round" />
+                            </svg>
+                            Груз застрахован
+                        </span>
+                    </div>
+                </div>
+
+                <!-- FORM -->
+                <aside class="form-card" aria-labelledby="form-title">
+                    <h2 id="form-title" class="form-card__title">Запросить перевозку</h2>
+                    <p class="form-card__subtitle">Рассчитаем стоимость и предложим оптимальный маршрут в течение 15
+                        минут.</p>
+
+                    <form id="request-form" class="form" novalidate>
+                        <div class="form__field">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" placeholder="Иван" autocomplete="name" required>
+                            <span class="form__error" data-error-for="name"></span>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__"
+                                autocomplete="tel" inputmode="tel" required>
+                            <span class="form__error" data-error-for="phone"></span>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="route">Маршрут</label>
+                            <input type="text" id="route" name="route" placeholder="Откуда → Куда" list="cities"
+                                required>
+                            <datalist id="cities">
+                                <option value="Санкт-Петербург"></option>
+                                <option value="Москва"></option>
+                                <option value="Мурманск"></option>
+                                <option value="Архангельск"></option>
+                                <option value="Новосибирск"></option>
+                                <option value="Екатеринбург"></option>
+                                <option value="Казань"></option>
+                                <option value="Краснодар"></option>
+                                <option value="Владивосток"></option>
+                                <option value="Минск"></option>
+                            </datalist>
+                            <span class="form__error" data-error-for="route"></span>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="cargo-type">Параметры груза</label>
+                            <select id="cargo-type" name="cargo-type" required>
+                                <option value="">Вес, объём, тип</option>
+                                <option value="small">Малый (до 1 т)</option>
+                                <option value="medium">Средний (1–10 т)</option>
+                                <option value="large">Крупный (10–20 т)</option>
+                                <option value="oversize">Негабарит (20+ т)</option>
+                            </select>
+                            <span class="form__error" data-error-for="cargo-type"></span>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="comment">Дополнительно</label>
+                            <textarea id="comment" name="comment" rows="2" placeholder="Комментарий"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--block">
+                            Отправить запрос
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+
+                        <p class="form-card__privacy">Ваши данные под защитой. Используем их только для расчёта.</p>
+                    </form>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ========== FEATURES ========== -->
+        <section class="features" aria-label="Ключевые преимущества">
+            <div class="container features__grid">
+                <div class="feature">
+                    <div class="feature__value" data-counter="420" data-suffix="">420</div>
+                    <div>
+                        <p class="feature__label">МАШИН В ПАРКЕ</p>
+                        <p class="feature__desc">Собственный автопарк для грузов любого типа</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature__value">24/7</div>
+                    <div>
+                        <p class="feature__label">ОТСЛЕЖИВАНИЕ НА МАРШРУТЕ</p>
+                        <p class="feature__desc">Вы всегда знаете, где находится ваш груз</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature__icon" aria-hidden="true">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+                                stroke="#1A1A1A" stroke-width="1.5" />
+                            <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke="#1A1A1A" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="feature__label">СТРАХОВАНИЕ ГРУЗА</p>
+                        <p class="feature__desc">Полная финансовая защита на всём маршруте</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========== SERVICES ========== -->
+        <section class="services" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="services__head">
+                    <div>
+                        <p class="suptitle">ПЕРЕВОЗИМ</p>
+                        <h2 id="services-title" class="section-title">ЛЮБЫЕ ГРУЗЫ</h2>
+                    </div>
+                    <div class="services__head-desc">
+                        <p>Организуем перевозку под вашу задачу — от малых партий до крупногабаритных грузов. Подберём
+                            транспорт, маршрут и оформим все документы.</p>
+                        <!-- Кнопка получила id для JS -->
+                        <button type="button" class="link-arrow" id="btn-show-services">Все услуги ↓</button>
+                    </div>
+                </div>
+
+                <div class="services__grid" id="services-grid">
+                    <!-- Карточка 1 -->
+                    <article class="service-card" style="--bg:url('./assets/1.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 7l9-4 9 4-9 4-9-4z" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linejoin="round" />
+                                <path d="M3 7v10l9 4 9-4V7" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linejoin="round" />
+                                <path d="M12 11v10" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Сборные грузы</h3>
+                            <p>Выгодные решения для малого и среднего бизнеса</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Контейнеры:</span>
+                                <div class="tab-list">
+                                    <span class="tab">20' (5.9×2.35×2.39 м)</span>
+                                    <span class="tab">40' HC (12.03×2.35×2.69 м)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 2 -->
+                    <article class="service-card" style="--bg:url('./assets/2.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <rect x="2" y="9" width="14" height="9" rx="1" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <path d="M16 12h3l3 3v3h-6" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linejoin="round" />
+                                <circle cx="7" cy="19" r="2" stroke="currentColor" stroke-width="1.5" />
+                                <circle cx="18" cy="19" r="2" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Негабаритные грузы</h3>
+                            <p>Организуем сложные перевозки под ключ</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Контейнеры:</span>
+                                <div class="tab-list">
+                                    <span class="tab">Open Top 20' (5.9×2.35×2.35 м)</span>
+                                    <span class="tab">Flat Rack 40' (12.03×2.44×2.59 м)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 3 -->
+                    <article class="service-card" style="--bg:url('./assets/1.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Температурные грузы</h3>
+                            <p>Сохраняем нужный режим на всём пути</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Контейнеры:</span>
+                                <div class="tab-list">
+                                    <span class="tab">Reefer 20' (5.44×2.29×2.27 м)</span>
+                                    <span class="tab">Reefer 40' HC (11.58×2.29×2.55 м)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 4 -->
+                    <article class="service-card" style="--bg:url('./assets/2.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="6" width="18" height="12" rx="1" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <path d="M3 10h18M7 6v12M17 6v12" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Контейнерные перевозки</h3>
+                            <p>По России и международным направлениям</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Контейнеры:</span>
+                                <div class="tab-list">
+                                    <span class="tab">20' Standard (5.9×2.35×2.39 м)</span>
+                                    <span class="tab">40' HC (12.03×2.35×2.69 м)</span>
+                                    <span class="tab">40' Pallet Wide (12.03×2.44×2.69 м)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- НОВЫЕ КАРТОЧКИ (скрыты по умолчанию классом service-card--hidden) -->
+
+                    <!-- Карточка 5 -->
+                    <article class="service-card service-card--hidden" style="--bg:url('./assets/hero.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
+                                <path
+                                    d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                                    stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Международные перевозки</h3>
+                            <p>Доставка грузов в страны СНГ, Европы и Азии</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Контейнеры:</span>
+                                <div class="tab-list">
+                                    <span class="tab">20' Standard (5.9×2.35×2.39 м)</span>
+                                    <span class="tab">40' HC (12.03×2.35×2.69 м)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 6 -->
+                    <article class="service-card service-card--hidden" style="--bg:url('./assets/1.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Экспресс-доставка</h3>
+                            <p>Срочная перевозка небольших партий и документов</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Транспорт:</span>
+                                <div class="tab-list">
+                                    <span class="tab">Каблук (до 1.5 т)</span>
+                                    <span class="tab">Газель (до 3 т)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 7 -->
+                    <article class="service-card service-card--hidden" style="--bg:url('./assets/2.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Перевозка спецтехники</h3>
+                            <p>Тракторы, экскаваторы, катки на низкорамных платформах</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Платформы:</span>
+                                <div class="tab-list">
+                                    <span class="tab">Трал 20м (до 40 т)</span>
+                                    <span class="tab">Трал 30м (до 60 т)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 8 -->
+                    <article class="service-card service-card--hidden" style="--bg:url('./assets/hero.jpg')">
+                        <span class="service-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <div class="service-card__body">
+                            <h3>Импорт из Китая</h3>
+                            <p>Выкуп, консолидация и доставка товаров под ключ</p>
+                            <div class="service-card__tabs">
+                                <span class="tab-label">Контейнеры:</span>
+                                <div class="tab-list">
+                                    <span class="tab">40' HC (12.03×2.35×2.69 м)</span>
+                                    <span class="tab">45' HC (13.55×2.35×2.69 м)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== HOW WE WORK ========== -->
+        <section class="how" id="how" aria-labelledby="how-title">
+            <div class="container">
+                <div class="how__head">
+                    <p class="suptitle">ПРОЦЕСС</p>
+                    <h2 id="how-title" class="section-title">КАК МЫ РАБОТАЕМ</h2>
+                </div>
+                <ol class="how__steps">
+                    <li class="step">
+                        <span class="step__num">01</span>
+                        <h3>Заявка</h3>
+                        <p>Оставляете заявку на сайте или звоните. Уточняем детали груза и маршрута.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step__num">02</span>
+                        <h3>Расчёт</h3>
+                        <p>Менеджер рассчитывает стоимость за 15 минут и фиксирует её в договоре.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step__num">03</span>
+                        <h3>Погрузка</h3>
+                        <p>Подаём транспорт в согласованное время. Контролируем крепление и упаковку.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step__num">04</span>
+                        <h3>Доставка</h3>
+                        <p>Везём по маршруту с отслеживанием 24/7. Выгружаем и передаём документы.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ========== CALCULATOR ========== -->
+        <section class="calc" id="calculator" aria-labelledby="calc-title">
+            <div class="container">
+                <div class="calc__head">
+                    <p class="suptitle">РАСЧЁТ СТОИМОСТИ</p>
+                    <h2 id="calc-title" class="section-title">КАЛЬКУЛЯТОР ПЕРЕВОЗКИ</h2>
+                    <p class="calc__desc">Оцените примерную стоимость перевозки. Точный расчёт — после уточнения деталей
+                        менеджером.</p>
+                </div>
+
+                <div class="calc__layout">
+                    <form id="calc-form" class="calc__form" novalidate>
+                        <div class="form__field">
+                            <label for="calc-from">Откуда</label>
+                            <input type="text" id="calc-from" placeholder="Например, Санкт-Петербург" list="cities"
+                                required>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="calc-to">Куда</label>
+                            <input type="text" id="calc-to" placeholder="Например, Мурманск" list="cities" required>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="calc-distance">Расстояние, км</label>
+                            <input type="number" id="calc-distance" min="1" max="15000" placeholder="Например, 1340"
+                                required>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="calc-weight">Вес груза, тонн</label>
+                            <input type="number" id="calc-weight" min="0.1" max="40" step="0.1"
+                                placeholder="Например, 5" required>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="calc-type">Тип перевозки</label>
+                            <select id="calc-type">
+                                <option value="standard">Стандартная (тент)</option>
+                                <option value="refrigerated">Рефрижератор (+30%)</option>
+                                <option value="oversize">Негабарит (+60%)</option>
+                                <option value="container">Контейнер (+25%)</option>
+                            </select>
+                        </div>
+
+                        <div class="form__field">
+                            <label class="checkbox">
+                                <input type="checkbox" id="calc-urgent">
+                                <span>Срочная доставка (+20%)</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--block">
+                            Рассчитать стоимость
+                        </button>
+                    </form>
+
+                    <div class="calc__result" id="calc-result" aria-live="polite" role="status">
+                        <p class="calc__result-label">Примерная стоимость:</p>
+                        <p class="calc__result-value" id="calc-price">— ₽</p>
+                        <p class="calc__result-range" id="calc-range"></p>
+                        <ul class="calc__breakdown" id="calc-breakdown"></ul>
+                        <p class="calc__note">* Расчёт предварительный. Итоговая стоимость зависит от маршрута, сезона и
+                            дополнительных условий.</p>
+
+                        <div class="calc__result" id="calc-result" aria-live="polite" role="status">
+                            <div class="calc__actions">
+                                <!-- Заменили href="#request-form" на button с id="calc-submit-request" -->
+                                <button type="button" class="btn btn--primary btn--block" id="calc-submit-request">
+                                    Зафиксировать цену
+                                </button>
+                                <button type="button" class="btn btn--ghost btn--block" id="calc-pdf">
+                                    Скачать расчёт (PDF)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        </div>
+        </div>
+        </div>
+        </section>
+
+        <!-- ========== CLIENTS ========== -->
+        <section class="clients" aria-labelledby="clients-title">
+            <div class="container">
+                <p class="clients__label">НАМ ДОВЕРЯЮТ БОЛЕЕ 1 200 КОМПАНИЙ</p>
+                <ul class="clients__grid" id="clients-title">
+                    <li>СЕВЕРСТАЛЬ</li>
+                    <li>ГАЗПРОМБАНК</li>
+                    <li>РОСАТОМ</li>
+                    <li>ЛЕНТА</li>
+                    <li>ПОЧТА РОССИИ</li>
+                    <li>МАГНИТ</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== REVIEWS ========== -->
+        <section class="reviews" aria-labelledby="reviews-title">
+            <div class="container">
+                <div class="reviews__head">
+                    <div>
+                        <p class="suptitle">ОТЗЫВЫ</p>
+                        <h2 id="reviews-title" class="section-title">ГОВОРЯТ КЛИЕНТЫ</h2>
+                    </div>
+                    <div class="reviews__rating">
+                        <strong>4.9</strong>
+                        <span>★★★★★</span>
+                        <small>на основе 340+ отзывов</small>
+                    </div>
+                </div>
+
+                <div class="reviews__grid">
+                    <article class="review">
+                        <p class="review__text">«Перевезли 40-футовый контейнер из СПб в Новосибирск за 5 дней. Всё в
+                            срок, груз цел. Персональный менеджер отвечал даже ночью.»</p>
+                        <div class="review__author">
+                            <span class="review__avatar" aria-hidden="true">АК</span>
+                            <div>
+                                <strong>Алексей Ковалёв</strong>
+                                <small>Логист, ООО «ТехноСнаб»</small>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="review">
+                        <p class="review__text">«Негабарит на 24 тонны — обычно это головная боль. Здесь всё
+                            организовали под ключ: документы, сопровождение, погрузку.»</p>
+                        <div class="review__author">
+                            <span class="review__avatar" aria-hidden="true">МС</span>
+                            <div>
+                                <strong>Марина Соколова</strong>
+                                <small>Директор, «СеверПром»</small>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="review">
+                        <p class="review__text">«Работаем третий год. Ни одной просрочки. Рефрижераторы в идеальном
+                            состоянии, температурный режим держат чётко.»</p>
+                        <div class="review__author">
+                            <span class="review__avatar" aria-hidden="true">ДП</span>
+                            <div>
+                                <strong>Дмитрий Петров</strong>
+                                <small>Закупки, «ФрешЛогистик»</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GEOGRAPHY ========== -->
+        <section class="geo" aria-labelledby="geo-title">
+            <div class="container geo__inner">
+                <div class="geo__text">
+                    <p class="suptitle">ГЕОГРАФИЯ</p>
+                    <h2 id="geo-title" class="section-title">60+ РЕГИОНОВ<br>РОССИИ И СНГ</h2>
+                    <ul class="geo__list">
+                        <li><strong>1 200+</strong> городов доставки</li>
+                        <li><strong>15 лет</strong> на рынке логистики</li>
+                        <li><strong>98,7%</strong> грузов доставлено в срок</li>
+                    </ul>
+                </div>
+                <div class="geo__map">
+                    <img src="map.svg" alt="Карта географии перевозок Северный Путь" width="500" height="300"
+                        loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TRUST ========== -->
+        <section class="trust" id="about" aria-labelledby="trust-title">
+            <div class="trust__bg" role="img" aria-label="Фура на серпантине в горах"></div>
+            <div class="container trust__inner">
+                <p class="suptitle">НАДЁЖНАЯ ЛОГИСТИКА</p>
+                <h2 id="trust-title" class="trust__title">ВАШ ГРУЗ —<br><span>НАША ОТВЕТСТВЕННОСТЬ</span></h2>
+
+                <ul class="trust__features">
+                    <li>Фиксированная стоимость</li>
+                    <li>Чёткие сроки доставки</li>
+                    <li>Персональный менеджер</li>
+                    <li>Страхование на полную стоимость</li>
+                </ul>
+
+                <div class="trust__actions">
+                    <a href="#calculator" class="btn btn--primary">
+                        Оставить заявку
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#contacts" class="link-underline">Получить консультацию</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FAQ ========== -->
+        <section class="faq" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="faq__head">
+                    <p class="suptitle">ВОПРОСЫ</p>
+                    <h2 id="faq-title" class="section-title">ЧАСТО СПРАШИВАЮТ</h2>
+                </div>
+                <div class="faq__list">
+                    <details class="faq__item" open>
+                        <summary>Сколько стоит перевозка груза?</summary>
+                        <p>Стоимость зависит от расстояния, веса, типа груза и срочности. Воспользуйтесь калькулятором
+                            на сайте или оставьте заявку — менеджер рассчитает точную цену за 15 минут.</p>
+                    </details>
+                    <details class="faq__item">
+                        <summary>Как застрахован груз?</summary>
+                        <p>Каждый груз застрахован на полную стоимость. Мы работаем с ведущими страховыми компаниями и
+                            компенсируем ущерб в случае форс-мажора.</p>
+                    </details>
+                    <details class="faq__item">
+                        <summary>Какие сроки доставки?</summary>
+                        <p>Сроки зависят от направления. В среднем 300–800 км в сутки. Точный срок фиксируется в
+                            договоре.</p>
+                    </details>
+                    <details class="faq__item">
+                        <summary>Работаете ли вы с физическими лицами?</summary>
+                        <p>Да, мы работаем и с юридическими, и с физическими лицами. Для частных клиентов действуют
+                            гибкие условия.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="contacts">
+        <div class="container footer__inner">
+            <div>
+                <strong>Северный Путь</strong>
+                <p>Грузоперевозки по России и СНГ</p>
+                <p>198035, Санкт-Петербург,<br>ул. Портовая, 18, офис 305</p>
+            </div>
+            <div>
+                <p>Телефон: <a href="tel:+78125551488">+7 (812) 555-14-88</a></p>
+                <p>Email: <a href="mailto:info@severny-put.ru">info@severny-put.ru</a></p>
+                <p>Режим работы: Пн–Вс, 24/7</p>
+            </div>
+            <div class="footer__social">
+                <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">Telegram</a>
+                <a href="https://wa.me/78125551488" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+                <a href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">ВКонтакте</a>
+            </div>
+            <p class="footer__copy">© <span id="year"></span> ООО «Северный Путь». Все права защищены.</p>
+            <p><a href="docs.html" style="color: var(--accent);">📚 Документация</a></p>
+        </div>
+    </footer>
+
+    <!-- ========== MOBILE STICKY BAR ========== -->
+    <div class="mobile-bar" aria-label="Быстрые действия">
+        <a href="tel:+78125551488" class="mobile-bar__btn" aria-label="Позвонить">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"
+                    stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+            </svg>
+            <span>Позвонить</span>
+        </a>
+        <a href="https://t.me/" target="_blank" rel="noopener" class="mobile-bar__btn" aria-label="Telegram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M21 3L3 10.5l5 2 2 6 3-4 5 3 3-14.5z" stroke="currentColor" stroke-width="2"
+                    stroke-linejoin="round" />
+            </svg>
+            <span>Telegram</span>
+        </a>
+        <a href="#request-form" class="mobile-bar__btn mobile-bar__btn--accent" aria-label="Заявка">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            <span>Заявка</span>
+        </a>
+    </div>
+
+    <!-- ========== SCROLL TO TOP ========== -->
+    <button class="scroll-top" id="scroll-top" aria-label="Наверх">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
